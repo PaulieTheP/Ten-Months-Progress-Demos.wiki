@@ -8,3 +8,4 @@ Purpose of this document
 3.	To enlist help from both groups above to organise and execute the March assemblies in Ireland. 
 
 
+
